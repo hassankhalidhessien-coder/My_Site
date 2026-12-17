@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أكاديمية الحل | الصف الثالث الثانوي</title>
+<meta name="description" content="اختبار قياسي وخطط علاجية ومتابعة لطلاب الصف الثالث الثانوي.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyNTIiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMjgzLjEgMzUuNyBBMjIyIDIyMiAwIDAgMSA0NjAuNCAzNDIuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjMwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDMzLjMgMzg5LjYgQTIyMiAyMjIgMCAwIDEgNzguNyAzODkuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjMwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTEuNiAzNDIuNyBBMjIyIDIyMiAwIDAgMSAyMjguOSAzNS43IiBmaWxsPSJub25lIiBzdHJva2U9IiNGNUIwMUIiIHN0cm9rZS13aWR0aD0iMzAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE4NCIgZmlsbD0iIzEwMkE1RSIvPgo8cGF0aCBkPSJNMTY4IDIzMiBMMjMyIDI5NiBMMzU2IDE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjQyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTEzMiAzMTggUTE5NiAzMDAgMjQ4IDM0OCBMMjQ4IDM5OCBRMTk2IDM1OCAxMzIgMzcwIFogTTM4MCAzMTggUTMxNiAzMDAgMjY0IDM0OCBMMjY0IDM5OCBRMzE2IDM1OCAzODAgMzcwIFoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ===== ألوان الهوية: غيّر القيم هنا فقط (صيغة RGB) ===== */
+:root{
+  --primary: 16 42 94;      /* الأساسي: كحلي */
+  --secondary: 30 76 160;   /* الثانوي: أزرق */
+  --accent: 245 176 27;     /* التمييز: ذهبي */
+}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:5rem}
+body{font-family:'Cairo',sans-serif}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important}}
+.math-expr{font-family:'Cairo',system-ui,sans-serif;font-weight:700;unicode-bidi:isolate}
+.quiz-opt{transition:border-color .15s,background-color .15s,transform .12s}
+.quiz-opt:active{transform:scale(.99)}
+.q-dot{transition:background-color .15s,color .15s,border-color .15s}
+.frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.15;margin:0 .2em;font-size:.92em}
+.frac>.num{border-bottom:1.5px solid currentColor;padding:0 .3em 2px}
+.frac>.den{padding:2px .3em 0}
+</style>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{
+  primary:'rgb(var(--primary) / <alpha-value>)',
+  secondary:'rgb(var(--secondary) / <alpha-value>)',
+  accent:'rgb(var(--accent) / <alpha-value>)'
+}}}}
+</script>
+</head>
+<body class="bg-white text-slate-700 antialiased">
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+    <a href="#home" class="flex items-center gap-3"><span class="relative grid place-items-center w-12 h-12 shrink-0 rounded-full bg-white overflow-hidden"><span class="font-black text-primary">الحل</span><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyNTIiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMjgzLjEgMzUuNyBBMjIyIDIyMiAwIDAgMSA0NjAuNCAzNDIuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjMwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDMzLjMgMzg5LjYgQTIyMiAyMjIgMCAwIDEgNzguNyAzODkuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjMwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTEuNiAzNDIuNyBBMjIyIDIyMiAwIDAgMSAyMjguOSAzNS43IiBmaWxsPSJub25lIiBzdHJva2U9IiNGNUIwMUIiIHN0cm9rZS13aWR0aD0iMzAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE4NCIgZmlsbD0iIzEwMkE1RSIvPgo8cGF0aCBkPSJNMTY4IDIzMiBMMjMyIDI5NiBMMzU2IDE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjQyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTEzMiAzMTggUTE5NiAzMDAgMjQ4IDM0OCBMMjQ4IDM5OCBRMTk2IDM1OCAxMzIgMzcwIFogTTM4MCAzMTggUTMxNiAzMDAgMjY0IDM0OCBMMjY0IDM5OCBRMzE2IDM1OCAzODAgMzcwIFoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=" alt="شعار أكاديمية الحل" class="absolute inset-0 w-full h-full object-contain bg-white" onerror="this.remove()"></span>
+      <span><b class="block text-primary text-base sm:text-lg leading-tight">أكاديمية الحل</b><span class="hidden sm:block text-xs text-slate-500">الصف الثالث الثانوي</span></span></a>
+    <div class="flex items-center gap-2 sm:gap-4">
+      <a href="tel:0116510772" class="hidden md:flex items-center gap-2 text-sm font-bold text-primary"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><bdi dir="ltr">0116510772</bdi></a>
+      <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 bg-accent text-primary !px-4 !py-2 text-sm">سجّل الآن</a>
+      <button id="menuBtn" class="lg:hidden p-2 text-primary" aria-label="القائمة" aria-expanded="false" aria-controls="menu">
+        <svg class="w-7 h-7" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="hidden lg:block border-t border-slate-100"><div class="max-w-6xl mx-auto px-4 flex justify-center gap-8 text-sm font-semibold"><a href="#home" class="nav-link py-3 border-b-2 border-transparent hover:text-secondary">الرئيسية</a><a href="#stages" class="nav-link py-3 border-b-2 border-transparent hover:text-secondary">المرحلة الدراسية</a><a href="#quiz" class="nav-link py-3 border-b-2 border-transparent hover:text-secondary">الاختبار التشخيصي</a><a href="#why" class="nav-link py-3 border-b-2 border-transparent hover:text-secondary">لماذا نحن</a><a href="#news" class="nav-link py-3 border-b-2 border-transparent hover:text-secondary">الأنشطة والخدمات</a><a href="#contact" class="nav-link py-3 border-b-2 border-transparent hover:text-secondary">التواصل والتسجيل</a></div></nav>
+  <nav id="menu" class="hidden lg:!hidden border-t border-slate-100 px-4 py-2"><a href="#home" class="block py-2 font-semibold hover:text-secondary">الرئيسية</a><a href="#stages" class="block py-2 font-semibold hover:text-secondary">المرحلة الدراسية</a><a href="#quiz" class="block py-2 font-semibold hover:text-secondary">الاختبار التشخيصي</a><a href="#why" class="block py-2 font-semibold hover:text-secondary">لماذا نحن</a><a href="#news" class="block py-2 font-semibold hover:text-secondary">الأنشطة والخدمات</a><a href="#contact" class="block py-2 font-semibold hover:text-secondary">التواصل والتسجيل</a></nav>
+</header>
+
+<main>
+<section id="home" class="bg-gradient-to-b from-sky-50 to-white overflow-hidden">
+  <div class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block bg-accent/20 text-primary font-bold text-sm rounded-full px-4 py-1.5 mb-5">اقترب موعد الامتحان!</span>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-primary !leading-[1.45]">13 عاماً من الدراسة<br><span class="text-accent">حصادها امتحان واحد</span></h1>
+      <p class="mt-5 text-lg font-bold text-secondary">هل أنت خائف؟</p>
+      <ul class="mt-2 space-y-1 leading-8">
+        <li>• هل تعتقد أن شرح الكتاب غير كافٍ؟</li>
+        <li>• هل ترى أحد أصدقائك يعتبر ما لا تعرفه شيئاً تافهاً؟</li>
+        <li>• أعتقد أنه قد تكون لديك مشاكل من الأعوام السابقة!</li>
+      </ul>
+      <div class="mt-7 flex flex-col sm:flex-row gap-3">
+        <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 bg-primary text-white shadow-lg shadow-primary/30">التسجيل والقبول</a>
+        <a href="#quiz" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 border-2 border-primary text-primary">جرّب الاختبار القياسي</a>
+      </div>
+    </div>
+    <div class="relative">
+      <div class="absolute -inset-4 bg-accent/20 rounded-[3rem] rotate-3"></div>
+      <div class="relative rounded-[2rem] bg-gradient-to-br from-primary to-secondary text-white p-7 sm:p-9 shadow-2xl">
+        <p class="font-bold text-accent">الخبر الجيد</p>
+        <p class="mt-3 leading-9">قد تظن أن العودة لمقررات الأعوام السابقة إضاعة وقت، وهي كذلك، لكن <b class="text-accent">ليس عليك العودة لها!</b></p>
+        <p class="mt-4 leading-9 text-sky-100">يرتبط مقرر الصف الثالث بعدد قليل من مواضيع الأعوام السابقة، خصوصاً في مواد المساق العلمي.</p>
+        <div class="mt-6 flex items-center gap-4 bg-white/10 rounded-2xl p-4"><span class="text-6xl font-black text-accent">3</span><span class="font-bold leading-7">ساعات<br>أقصى مدة للخطة العلاجية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stages" class="py-16"><div class="max-w-6xl mx-auto px-4">
+<div class="text-center mb-10"><h2 class="text-3xl md:text-4xl font-extrabold text-primary">المرحلة الدراسية: الصف الثالث الثانوي</h2><span class="block w-16 h-1.5 bg-accent rounded-full mx-auto my-3"></span><p class="text-slate-500">رحلتك معنا في أربع خطوات</p></div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+<article class="rounded-2xl p-6 shadow-md bg-primary text-white"><span class="grid place-items-center w-20 h-20 rounded-full bg-white/90 text-primary mx-auto"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H5v16h14V5h-4"/><path d="m8.5 14 2.5 2.5 4.5-5"/></svg></span><h3 class="mt-5 text-xl font-extrabold text-center">١. اختبار قياسي</h3><p class="mt-2 text-sm leading-7 text-center">يحدد نقاط ضعفك في المواضيع المرتبطة بمقرر الصف الثالث.</p></article><article class="rounded-2xl p-6 shadow-md bg-secondary text-white"><span class="grid place-items-center w-20 h-20 rounded-full bg-white/90 text-primary mx-auto"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg></span><h3 class="mt-5 text-xl font-extrabold text-center">٢. ملخص تنفيذي</h3><p class="mt-2 text-sm leading-7 text-center">يوضح لك ما الذي ينقصك وكيف تعالجه.</p></article><article class="rounded-2xl p-6 shadow-md bg-sky-500 text-white"><span class="grid place-items-center w-20 h-20 rounded-full bg-white/90 text-primary mx-auto"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3 class="mt-5 text-xl font-extrabold text-center">٣. خطة علاجية</h3><p class="mt-2 text-sm leading-7 text-center">خطط مركّزة لا تتخطى ثلاث ساعات، دون العودة لمقررات الأعوام السابقة كاملة.</p></article><article class="rounded-2xl p-6 shadow-md bg-accent text-primary"><span class="grid place-items-center w-20 h-20 rounded-full bg-white/90 text-primary mx-auto"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6 6 0 0 1 3.5 5.5"/></svg></span><h3 class="mt-5 text-xl font-extrabold text-center">٤. متابعة وإعداد</h3><p class="mt-2 text-sm leading-7 text-center">عبر وسائل التواصل مع طلبة متفوقين من الأعوام السابقة.</p></article>
+</div></div></section>
+
+<section id="quiz" class="py-16 bg-gradient-to-b from-white via-sky-50/70 to-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <span class="inline-block bg-accent/25 text-primary font-bold text-xs sm:text-sm rounded-full px-4 py-1 mb-3">تشخيص مجاني فوري</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-primary">اختبار الرياضيات التشخيصي</h2>
+      <span class="block w-16 h-1.5 bg-accent rounded-full mx-auto my-3"></span>
+      <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-7">30 سؤالاً مصممة لتحديد ما إذا كانت لديك فجوة في أحد الأساسيات الأربعة المرتبطة بمقرر الصف الثالث الثانوي، مع تشخيص مفصل وملخص لأهم العلاقات المثلثية.</p>
+    </div>
+
+    <!-- شاشة البداية -->
+    <div id="quizIntro" class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-8">
+      <div class="grid sm:grid-cols-2 gap-4 mb-6">
+        <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4 flex gap-3 items-start">
+          <span class="shrink-0 w-9 h-9 rounded-xl bg-primary text-accent font-black grid place-items-center text-sm">٨</span>
+          <div>
+            <h3 class="font-extrabold text-primary text-sm sm:text-base">١. الإشارات الجبرية وتغييرها</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-6">العمليات الأساسية الأربع؛ تتكرر في كل مسائل الكتاب الأول.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4 flex gap-3 items-start">
+          <span class="shrink-0 w-9 h-9 rounded-xl bg-secondary text-white font-black grid place-items-center text-sm">٨</span>
+          <div>
+            <h3 class="font-extrabold text-primary text-sm sm:text-base">٢. المقادير الجبرية والعمليات عليها</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-6">أساس الدالة والتطبيق والنهايات والتفاضل والتكامل والكسور الجزئية.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4 flex gap-3 items-start">
+          <span class="shrink-0 w-9 h-9 rounded-xl bg-sky-500 text-white font-black grid place-items-center text-sm">٧</span>
+          <div>
+            <h3 class="font-extrabold text-primary text-sm sm:text-base">٣. المعادلات والمتباينات</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-6">مفتاح إيجاد مجال الدالة وحل شروط التعريف بدقة.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4 flex gap-3 items-start">
+          <span class="shrink-0 w-9 h-9 rounded-xl bg-accent text-primary font-black grid place-items-center text-sm">٧</span>
+          <div>
+            <h3 class="font-extrabold text-primary text-sm sm:text-base">٤. حساب المثلثات وأهم صيغه</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-6">ضروري لتفاضل وتكامل الدوال المثلثية، مع ملخص للعلاقات المثلثية.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-end justify-between bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-100">
+        <label class="block font-bold text-primary text-sm grow">
+          اسمك (اختياري — لإرفاقه في تقرير واتساب)
+          <input id="quizStudentName" type="text" placeholder="مثال: أحمد محمد" class="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 font-normal text-slate-700 focus:outline-none focus:ring-2 focus:ring-secondary">
+        </label>
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <button type="button" id="startQuizBtn" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-7 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 bg-primary text-white shadow-lg shadow-primary/25 whitespace-nowrap">
+            ابدأ الاختبار الآن
+          </button>
+          <button type="button" id="toggleTrigRefIntroBtn" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-5 py-3 transition hover:-translate-y-0.5 border-2 border-secondary/30 text-secondary bg-white whitespace-nowrap text-sm">
+            ملخص العلاقات المثلثية
+          </button>
+        </div>
+      </div>
+
+      <div id="trigRefIntroBox" class="hidden mt-6"></div>
+    </div>
+
+    <!-- شاشة الاختبار التفاعلي -->
+    <div id="quizActive" class="hidden bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden">
+      <div class="bg-primary text-white px-5 sm:px-7 py-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-sm">
+          <span id="quizTopicBadge" class="inline-flex items-center gap-1.5 bg-accent text-primary font-extrabold px-3 py-1 rounded-full text-xs sm:text-sm"></span>
+          <span class="font-bold"><span id="quizProgressText">سؤال 1 من 30</span> <span class="text-sky-200 font-normal mx-1">|</span> <span id="quizAnsweredCount" class="text-sky-200 font-semibold">تمت إجابة 0</span></span>
+        </div>
+        <div class="mt-3 h-2.5 bg-white/15 rounded-full overflow-hidden">
+          <div id="quizProgressBar" class="h-full bg-accent rounded-full transition-all duration-300" style="width:3.3%"></div>
+        </div>
+      </div>
+
+      <div class="p-5 sm:p-8">
+        <div class="flex items-start justify-between gap-3 mb-5">
+          <p class="text-xs font-bold text-slate-400" id="quizQuestionHint"></p>
+          <button type="button" id="toggleNavBtn" class="text-xs font-bold text-secondary hover:underline shrink-0">خريطة الأسئلة (30)</button>
+        </div>
+
+        <div id="quizQuestionNav" class="hidden mb-6 p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+          <p class="text-xs font-bold text-slate-500 mb-2">انتقل مباشرة لأي سؤال:</p>
+          <div id="quizNavDots" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <div id="quizQuestionText" class="text-lg sm:text-2xl font-extrabold text-primary leading-relaxed mb-6 math-expr"></div>
+
+        <div id="quizOptions" class="grid sm:grid-cols-2 gap-3"></div>
+
+        <p id="quizWarn" class="hidden mt-4 text-sm font-bold text-amber-700 bg-amber-50 border border-amber-200 rounded-xl px-4 py-2.5"></p>
+
+        <div class="mt-7 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+          <button type="button" id="prevQBtn" class="inline-flex items-center justify-center rounded-xl font-bold px-5 py-2.5 border border-slate-300 text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed">السابق</button>
+          <div class="flex items-center gap-2.5">
+            <button type="button" id="finishEarlyBtn" class="inline-flex items-center justify-center rounded-xl font-bold px-4 py-2.5 text-sm text-secondary hover:bg-sky-50">إنهاء وعرض النتيجة</button>
+            <button type="button" id="nextQBtn" class="inline-flex items-center justify-center rounded-xl font-bold px-6 py-2.5 bg-primary text-white hover:bg-secondary transition">التالي</button>
+            <button type="button" id="submitQuizBtn" class="hidden inline-flex items-center justify-center rounded-xl font-bold px-6 py-2.5 bg-accent text-primary hover:brightness-95 transition shadow-md">عرض التشخيص</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- شاشة النتيجة والملخص التشخيصي -->
+    <div id="quizResult" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-100">
+          <div>
+            <p class="text-sm font-bold text-secondary">التقرير التشخيصي</p>
+            <h3 id="resultHeadline" class="text-2xl sm:text-3xl font-black text-primary mt-1"></h3>
+            <p id="resultSubtext" class="text-sm sm:text-base text-slate-600 mt-2 leading-7"></p>
+          </div>
+          <div class="shrink-0 w-32 h-32 rounded-full bg-gradient-to-br from-primary to-secondary text-white flex flex-col items-center justify-center shadow-lg mx-auto md:mx-0">
+            <span id="resultScoreBig" class="text-3xl font-black text-accent leading-none">0/30</span>
+            <span id="resultPercent" class="text-sm font-bold mt-1.5 text-sky-100">0%</span>
+          </div>
+        </div>
+
+        <h4 class="font-extrabold text-primary text-lg mt-6 mb-4">تفصيل مستواك في المحاور الأربعة</h4>
+        <div id="topicBreakdown" class="grid sm:grid-cols-2 gap-4"></div>
+
+        <div class="mt-7 flex flex-col sm:flex-row gap-3">
+          <a id="sendReportWaBtn" href="https://wa.me/249116510772" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 bg-green-600 hover:bg-green-700 text-white shadow-md">
+            إرسال نتيجتي عبر واتساب لخطة علاجية
+          </a>
+          <button type="button" id="retakeQuizBtn" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 border-2 border-primary text-primary bg-white">
+            إعادة الاختبار
+          </button>
+        </div>
+      </div>
+
+      <!-- ملخص أهم العلاقات المثلثية داخل النتيجة -->
+      <div id="trigRefResultBox" class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-8"></div>
+
+      <!-- مراجعة الأسئلة والإجابات -->
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <h4 class="font-extrabold text-primary text-lg">مراجعة الأسئلة والشرح المختصر</h4>
+          <div id="reviewFilters" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div id="reviewList" class="space-y-3"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="py-16 bg-slate-50"><div class="max-w-6xl mx-auto px-4">
+<div class="text-center mb-10"><h2 class="text-3xl md:text-4xl font-extrabold text-primary">لماذا أكاديمية الحل؟</h2><span class="block w-16 h-1.5 bg-accent rounded-full mx-auto my-3"></span><p class="text-slate-500">مزايا صُممت لطالب ينتظره الامتحان</p></div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<article class="bg-white rounded-2xl p-7 text-center border border-slate-100 shadow-sm hover:shadow-lg transition"><span class="grid place-items-center w-14 h-14 rounded-2xl bg-secondary/10 text-secondary mx-auto"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><h3 class="mt-4 font-extrabold text-lg text-primary">تركيز على ما يهمك</h3><p class="mt-2 text-sm leading-7 text-slate-500">درسنا مقرر الصف الثالث وحددنا المواضيع المرتبطة به من الأعوام السابقة.</p></article><article class="bg-white rounded-2xl p-7 text-center border border-slate-100 shadow-sm hover:shadow-lg transition"><span class="grid place-items-center w-14 h-14 rounded-2xl bg-secondary/10 text-secondary mx-auto"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H5v16h14V5h-4"/><path d="m8.5 14 2.5 2.5 4.5-5"/></svg></span><h3 class="mt-4 font-extrabold text-lg text-primary">تشخيص قبل العلاج</h3><p class="mt-2 text-sm leading-7 text-slate-500">اختبار قياسي يبيّن نقاط ضعفك قبل أن تبدأ المذاكرة.</p></article><article class="bg-white rounded-2xl p-7 text-center border border-slate-100 shadow-sm hover:shadow-lg transition"><span class="grid place-items-center w-14 h-14 rounded-2xl bg-secondary/10 text-secondary mx-auto"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3 class="mt-4 font-extrabold text-lg text-primary">وقت قصير</h3><p class="mt-2 text-sm leading-7 text-slate-500">خطط علاجية لا تتخطى ثلاث ساعات.</p></article><article class="bg-white rounded-2xl p-7 text-center border border-slate-100 shadow-sm hover:shadow-lg transition"><span class="grid place-items-center w-14 h-14 rounded-2xl bg-secondary/10 text-secondary mx-auto"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6 6 0 0 1 3.5 5.5"/></svg></span><h3 class="mt-4 font-extrabold text-lg text-primary">طالب يشرح لطالب</h3><p class="mt-2 text-sm leading-7 text-slate-500">أقرب إليك من المعلم: مرّ بالمشاكل نفسها واضطر لعلاجها ونجح.</p></article><article class="bg-white rounded-2xl p-7 text-center border border-slate-100 shadow-sm hover:shadow-lg transition"><span class="grid place-items-center w-14 h-14 rounded-2xl bg-secondary/10 text-secondary mx-auto"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3 class="mt-4 font-extrabold text-lg text-primary">متابعة عبر التواصل</h3><p class="mt-2 text-sm leading-7 text-slate-500">خدمات متابعة وإعداد تصلك أينما كنت.</p></article><article class="bg-white rounded-2xl p-7 text-center border border-slate-100 shadow-sm hover:shadow-lg transition"><span class="grid place-items-center w-14 h-14 rounded-2xl bg-secondary/10 text-secondary mx-auto"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h16v13H3zM3 7l13-3v3M15 13.5h4"/></svg></span><h3 class="mt-4 font-extrabold text-lg text-primary">رسوم رمزية</h3><p class="mt-2 text-sm leading-7 text-slate-500">خدمة المتابعة برسوم رمزية منخفضة.</p></article>
+</div></div></section>
+
+<section aria-label="أرقام" class="bg-primary text-white py-12"><div class="max-w-6xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+<div><span class="flex justify-center text-accent"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><p class="text-4xl font-black text-accent mt-2">13</p><p class="text-sm font-semibold mt-1">عاماً من الدراسة</p></div><div><span class="flex justify-center text-accent"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H5v16h14V5h-4"/><path d="m8.5 14 2.5 2.5 4.5-5"/></svg></span><p class="text-4xl font-black text-accent mt-2">1</p><p class="text-sm font-semibold mt-1">امتحان واحد يحصدها</p></div><div><span class="flex justify-center text-accent"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><p class="text-4xl font-black text-accent mt-2">3</p><p class="text-sm font-semibold mt-1">ساعات: أقصى مدة للخطة العلاجية</p></div><div><span class="flex justify-center text-accent"><svg class="w-10 h-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .5l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5M14 10a4 4 0 0 0-6-.5l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5"/></svg></span><p class="text-4xl font-black text-accent mt-2">3</p><p class="text-sm font-semibold mt-1">خطوات: اختبر، اعرف، عالج</p></div>
+</div></section>
+
+<section id="news" class="py-16"><div class="max-w-6xl mx-auto px-4">
+<div class="text-center mb-10"><h2 class="text-3xl md:text-4xl font-extrabold text-primary">أخبار وأنشطة الأكاديمية</h2><span class="block w-16 h-1.5 bg-accent rounded-full mx-auto my-3"></span><p class="text-slate-500">ما نقدمه لك قبل الامتحان</p></div>
+<div class="grid md:grid-cols-3 gap-6">
+<article class="flex flex-col rounded-2xl overflow-hidden border border-slate-100 shadow-md"><div class="h-40 grid place-items-center bg-gradient-to-br from-primary to-secondary text-white"><svg class="w-16 h-16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M9 5H5v16h14V5h-4"/><path d="m8.5 14 2.5 2.5 4.5-5"/></svg></div><div class="p-5 flex flex-col grow"><span class="self-start text-xs font-bold bg-accent/20 text-primary rounded-full px-3 py-1">تنبيه</span><h3 class="mt-3 font-extrabold text-lg text-primary">اقترب موعد الامتحان!</h3><p class="mt-2 text-sm leading-7 text-slate-500 grow">هل أنت خائف؟ ابدأ بمعرفة نقاط ضعفك الآن، فهي أول خطوة للاطمئنان.</p><a href="#quiz" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 mt-4 bg-primary text-white !py-2 text-sm">جرّب الاختبار</a></div></article><article class="flex flex-col rounded-2xl overflow-hidden border border-slate-100 shadow-md"><div class="h-40 grid place-items-center bg-gradient-to-br from-secondary to-sky-500 text-white"><svg class="w-16 h-16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><div class="p-5 flex flex-col grow"><span class="self-start text-xs font-bold bg-accent/20 text-primary rounded-full px-3 py-1">رياضيات</span><h3 class="mt-3 font-extrabold text-lg text-primary">مشاكلك في الرياضيات</h3><p class="mt-2 text-sm leading-7 text-slate-500 grow">نعم، ربما في ثلاث ساعات تحل جميع مشاكلك في مادة الرياضيات!</p><a href="#quiz" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 mt-4 bg-primary text-white !py-2 text-sm">ابدأ التشخيص</a></div></article><article class="flex flex-col rounded-2xl overflow-hidden border border-slate-100 shadow-md"><div class="h-40 grid place-items-center bg-gradient-to-br from-sky-600 to-primary text-white"><svg class="w-16 h-16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5a6 6 0 0 1 3.5 5.5"/></svg></div><div class="p-5 flex flex-col grow"><span class="self-start text-xs font-bold bg-accent/20 text-primary rounded-full px-3 py-1">متابعة</span><h3 class="mt-3 font-extrabold text-lg text-primary">رفقة المتفوقين</h3><p class="mt-2 text-sm leading-7 text-slate-500 grow">متابعة وإعداد مع مجموعة من الطلبة المتفوقين من الأعوام السابقة.</p><a href="https://wa.me/249116510772?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9%20%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%20%D9%88%D8%B1%D8%B3%D9%88%D9%85%D9%87%D8%A7." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 mt-4 bg-primary text-white !py-2 text-sm">اسأل عن المتابعة</a></div></article>
+</div></div></section>
+
+<section id="contact" class="py-16 bg-gradient-to-b from-sky-50 to-white"><div class="max-w-4xl mx-auto px-4">
+<div class="text-center mb-10"><h2 class="text-3xl md:text-4xl font-extrabold text-primary">التواصل والتسجيل</h2><span class="block w-16 h-1.5 bg-accent rounded-full mx-auto my-3"></span><p class="text-slate-500">املأ البيانات وسيفتح الواتساب برسالة جاهزة</p></div>
+<div class="grid md:grid-cols-5 gap-6">
+  <form id="regForm" class="md:col-span-3 bg-white rounded-2xl shadow-lg p-6 space-y-4">
+    <label class="block font-bold text-primary">الاسم<input name="name" required autocomplete="name" class="mt-1 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal text-slate-700 focus:outline-none focus:ring-2 focus:ring-secondary"></label>
+    <label class="block font-bold text-primary">الخدمة المطلوبة<select name="service" class="mt-1 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal text-slate-700 bg-white"><option>الاختبار القياسي</option><option>خطة علاجية</option><option>المتابعة والإعداد</option></select></label>
+    <label class="block font-bold text-primary">ملاحظات (اختياري)<textarea name="note" rows="3" class="mt-1 w-full rounded-xl border border-slate-300 px-4 py-3 font-normal text-slate-700 focus:outline-none focus:ring-2 focus:ring-secondary"></textarea></label>
+    <button class="inline-flex items-center justify-center gap-2 rounded-xl font-bold px-6 py-3 transition hover:-translate-y-0.5 focus:outline-none focus-visible:ring-4 focus-visible:ring-accent/60 w-full bg-accent text-primary">إرسال عبر واتساب</button>
+  </form>
+  <div class="md:col-span-2 bg-primary text-white rounded-2xl p-6">
+    <h3 class="font-extrabold text-lg text-accent">اتصل بنا</h3>
+    <ul class="mt-3 space-y-3 font-semibold"><li><a class="hover:text-accent" href="tel:0116510772">سوداني: <bdi dir="ltr">0116510772</bdi></a></li><li><a class="hover:text-accent" href="tel:0928977050">MTN: <bdi dir="ltr">0928977050</bdi></a></li><li><a class="hover:text-accent" href="https://wa.me/249116510772">واتساب: <bdi dir="ltr">0116510772</bdi></a></li></ul>
+    <p class="mt-5 flex gap-2"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>الخرطوم - جبل أولياء - الكلاكلة</p>
+  </div>
+</div></div></section>
+</main>
+
+<footer class="bg-primary text-sky-100 pt-12">
+  <div class="max-w-6xl mx-auto px-4 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10">
+    <div><span class="relative grid place-items-center w-16 h-16 shrink-0 rounded-full bg-white overflow-hidden"><span class="font-black text-primary">الحل</span><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+PGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyNTIiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMjgzLjEgMzUuNyBBMjIyIDIyMiAwIDAgMSA0NjAuNCAzNDIuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjMwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNDMzLjMgMzg5LjYgQTIyMiAyMjIgMCAwIDEgNzguNyAzODkuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjMwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNTEuNiAzNDIuNyBBMjIyIDIyMiAwIDAgMSAyMjguOSAzNS43IiBmaWxsPSJub25lIiBzdHJva2U9IiNGNUIwMUIiIHN0cm9rZS13aWR0aD0iMzAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE4NCIgZmlsbD0iIzEwMkE1RSIvPgo8cGF0aCBkPSJNMTY4IDIzMiBMMjMyIDI5NiBMMzU2IDE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjVCMDFCIiBzdHJva2Utd2lkdGg9IjQyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTEzMiAzMTggUTE5NiAzMDAgMjQ4IDM0OCBMMjQ4IDM5OCBRMTk2IDM1OCAxMzIgMzcwIFogTTM4MCAzMTggUTMxNiAzMDAgMjY0IDM0OCBMMjY0IDM5OCBRMzE2IDM1OCAzODAgMzcwIFoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=" alt="شعار أكاديمية الحل" class="absolute inset-0 w-full h-full object-contain bg-white" onerror="this.remove()"></span><h3 class="mt-3 font-extrabold text-white text-lg">أكاديمية الحل</h3><p class="mt-2 text-sm leading-7">تشخيص، ثم خطة علاجية، ثم متابعة لطلاب الصف الثالث الثانوي.</p></div>
+    <div><h3 class="font-bold text-accent mb-3">روابط سريعة</h3><a href="#home" class="block py-1 text-sm hover:text-accent">الرئيسية</a><a href="#stages" class="block py-1 text-sm hover:text-accent">المرحلة الدراسية</a><a href="#quiz" class="block py-1 text-sm hover:text-accent">الاختبار التشخيصي</a><a href="#why" class="block py-1 text-sm hover:text-accent">لماذا نحن</a><a href="#news" class="block py-1 text-sm hover:text-accent">الأنشطة والخدمات</a><a href="#contact" class="block py-1 text-sm hover:text-accent">التواصل والتسجيل</a></div>
+    <div><h3 class="font-bold text-accent mb-3">بيانات التواصل</h3><ul class="space-y-2 text-sm"><li><a class="hover:text-accent" href="tel:0116510772">سوداني: <bdi dir="ltr">0116510772</bdi></a></li><li><a class="hover:text-accent" href="tel:0928977050">MTN: <bdi dir="ltr">0928977050</bdi></a></li><li><a class="hover:text-accent" href="https://wa.me/249116510772">واتساب: <bdi dir="ltr">0116510772</bdi></a></li><li>الخرطوم / جبل أولياء / الكلاكلة</li></ul></div>
+    <div><h3 class="font-bold text-accent mb-3">موقعنا على الخريطة</h3>
+      <iframe title="خريطة الكلاكلة" class="w-full h-40 rounded-xl border-0" loading="lazy" src="https://maps.google.com/maps?q=%D8%A7%D9%84%D9%83%D9%84%D8%A7%D9%83%D9%84%D8%A9%D8%8C%20%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85&z=13&hl=ar&output=embed"></iframe></div>
+  </div>
+  <p class="border-t border-white/10 text-center text-xs py-4">جميع الحقوق محفوظة © أكاديمية الحل <span id="year">2026</span></p>
+</footer>
+
+<a href="https://wa.me/249116510772" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب" class="fixed bottom-5 left-5 z-40 grid place-items-center w-14 h-14 rounded-full bg-green-500 text-white shadow-xl"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></a>
+
+<script>
+const menu=document.getElementById('menu'),menuBtn=document.getElementById('menuBtn');
+const setMenu=open=>{menu.classList.toggle('hidden',!open);menuBtn.setAttribute('aria-expanded',open)};
+menuBtn.onclick=()=>setMenu(menu.classList.contains('hidden'));
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
+
+document.getElementById('regForm').onsubmit=e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  let t=`السلام عليكم، أنا ${f.get('name')}، أريد التسجيل في: ${f.get('service')}.`;
+  if(f.get('note')) t+=`\nملاحظات: ${f.get('note')}`;
+  location.href='https://wa.me/249116510772?text='+encodeURIComponent(t);
+};
+
+const obs=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  document.querySelectorAll('.nav-link').forEach(a=>{
+    const on=a.hash==='#'+e.target.id;
+    a.classList.toggle('!border-accent',on);a.classList.toggle('text-secondary',on);
+  });
+}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>obs.observe(s));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* ===== الاختبار التشخيصي للرياضيات (30 سؤالاً) ===== */
+const TOPICS = [
+  {
+    id: 'signs',
+    title: 'الإشارات الجبرية وتغييرها',
+    short: 'الإشارات الجبرية',
+    why: 'تتكرر في كل مسائل الكتاب الأول؛ أي خطأ في الإشارة يفسد الحل كاملاً.',
+    remedy: 'راجع قاعدة جمع وطرح وضرب وقسمة الإشارات وفك الأقواس المسبوقة بسالب.'
+  },
+  {
+    id: 'algebra',
+    title: 'المقادير الجبرية والعمليات عليها',
+    short: 'المقادير الجبرية',
+    why: 'أساس دروس الدالة والتطبيق والنهايات والتفاضل والتكامل وباب الكسور الجزئية.',
+    remedy: 'ركّز على التحليل (مربعين، مكعبين، ثلاثي الحدود) وتوحيد المقامات وتجزئة الكسور.'
+  },
+  {
+    id: 'equations',
+    title: 'المعادلات والمتباينات',
+    short: 'المعادلات والمتباينات',
+    why: 'أساسية لإيجاد مجال الدالة (الكسرية والجذرية) وفترات التعريف.',
+    remedy: 'تدرّب على حل المعادلات التربيعية وعكس إشارة المتباينة عند الضرب أو القسمة في سالب.'
+  },
+  {
+    id: 'trig',
+    title: 'حساب المثلثات وأهم صيغه',
+    short: 'حساب المثلثات',
+    why: 'مطلوبة مباشرة لإيجاد تفاضل وتكامل الدوال المثلثية وتبسيط النواتج.',
+    remedy: 'احفظ ملخص العلاقات المثلثية أدناه (فيثاغورس، الضعف، الزوايا الخاصة، المقلوبات).'
+  }
+];
+
+const RAW_QUESTIONS = [
+  // 1. الإشارات الجبرية (8 أسئلة)
+  { topic:'signs', q:'احسب ناتج: (−7) + (−5)', opts:['−12','12','−2','2'], ans:0, exp:'عند جمع عددين سالبين نجمع القيمتين (7 + 5 = 12) ونحتفظ بالإشارة السالبة: −12.' },
+  { topic:'signs', q:'احسب ناتج: (−9) − (−4)', opts:['−5','−13','5','13'], ans:0, exp:'طرح العدد السالب يتحول إلى جمع: −9 + 4 = −5.' },
+  { topic:'signs', q:'احسب ناتج: (−6) × (−8)', opts:['48','−48','−14','14'], ans:0, exp:'حاصل ضرب عددين سالبين هو عدد موجب دائماً: 6 × 8 = 48.' },
+  { topic:'signs', q:'احسب ناتج: (−36) ÷ 9', opts:['−4','4','−27','27'], ans:0, exp:'قسمة سالب على موجب تعطي سالباً: −36 ÷ 9 = −4.' },
+  { topic:'signs', q:'فك الأقواس وبسّط: −(2س − 5)', opts:['−2س + 5','−2س − 5','2س + 5','2س − 5'], ans:0, exp:'الإشارة السالبة قبل القوس تغيّر إشارة كل حد داخله فتصبح −2س + 5.' },
+  { topic:'signs', q:'احسب ناتج: −3² + (−3)²', opts:['0','18','−18','6'], ans:0, exp:'انتبه: −3² = −(3×3) = −9، بينما (−3)² = (−3)×(−3) = +9، والمجموع = 0.' },
+  { topic:'signs', q:'بسّط المقدار: 5 − 3(2 − س)', opts:['3س − 1','−3س − 1','4 − 2س','11 + 3س'], ans:0, exp:'نوزّع −3 على القوس: 5 − 6 + 3س = 3س − 1.' },
+  { topic:'signs', q:'إذا كان س = −2، فإن قيمة المقدار (−س³ − 2س) تساوي:', opts:['12','−12','4','−4'], ans:0, exp:'(−2)³ = −8، ومع السالب تصبح +8، و−2(−2) = +4، إذن 8 + 4 = 12.' },
+
+  // 2. المقادير الجبرية والعمليات عليها (8 أسئلة)
+  { topic:'algebra', q:'بسّط: (3س² − 5س + 2) − (س² − 2س − 4)', opts:['2س² − 3س + 6','2س² − 7س − 2','4س² − 3س + 6','2س² − 3س − 2'], ans:0, exp:'بعد تغيير إشارات القوس الثاني نجمع الحدود المتشابهة: (3−1)س² + (−5+2)س + (2+4) = 2س² − 3س + 6.' },
+  { topic:'algebra', q:'ناتج فك مربع الحدانية (2س − 3)² هو:', opts:['4س² − 12س + 9','4س² − 9','4س² + 12س + 9','4س² − 6س + 9'], ans:0, exp:'(أ − ب)² = أ² − 2أب + ب² = 4س² − 12س + 9.' },
+  { topic:'algebra', q:'تحليل المقدار (س² − 5س + 6) إلى عوامل هو:', opts:['(س − 2)(س − 3)','(س + 2)(س − 3)','(س − 1)(س − 6)','(س + 2)(س + 3)'], ans:0, exp:'نبحث عن عددين حاصل ضربهما +6 ومجموعهما −5، وهما −2 و −3.' },
+  { topic:'algebra', q:'تحليل الفرق بين مربعين (9س² − 16) هو:', opts:['(3س − 4)(3س + 4)','(3س − 4)²','(9س − 4)(س + 4)','(3س − 8)(3س + 2)'], ans:0, exp:'أ² − ب² = (أ − ب)(أ + ب) أي (3س − 4)(3س + 4).' },
+  { topic:'algebra', q:'باختصار الكسر <span class="frac"><span class="num">س² − 9</span><span class="den">س − 3</span></span> (حيث س ≠ 3) نحصل على:', opts:['س + 3','س − 3','س² + 3','3'], ans:0, exp:'نحلل البسط (س − 3)(س + 3) ثم نختصر (س − 3) مع المقام فيبقى س + 3.' },
+  { topic:'algebra', q:'تحليل الفرق بين مكعبين (س³ − 8) هو:', opts:['(س − 2)(س² + 2س + 4)','(س − 2)(س² − 2س + 4)','(س + 2)(س² − 2س + 4)','(س − 2)³'], ans:0, exp:'أ³ − ب³ = (أ − ب)(أ² + أب + ب²) = (س − 2)(س² + 2س + 4).' },
+  { topic:'algebra', q:'ناتج جمع الكسرين <span class="frac"><span class="num">1</span><span class="den">س</span></span> + <span class="frac"><span class="num">2</span><span class="den">س + 1</span></span> هو:', opts:['<span class="frac"><span class="num">3س + 1</span><span class="den">س(س + 1)</span></span>','<span class="frac"><span class="num">3</span><span class="den">2س + 1</span></span>','<span class="frac"><span class="num">3س − 1</span><span class="den">س(س + 1)</span></span>','<span class="frac"><span class="num">2س + 1</span><span class="den">س(س + 1)</span></span>'], ans:0, exp:'بتوحيد المقامات: البسط = (س + 1) + 2س = 3س + 1، والمقام = س(س + 1).' },
+  { topic:'algebra', q:'عند تجزئة <span class="frac"><span class="num">5</span><span class="den">(س − 1)(س + 4)</span></span> = <span class="frac"><span class="num">أ</span><span class="den">س − 1</span></span> + <span class="frac"><span class="num">ب</span><span class="den">س + 4</span></span>، فإن (أ، ب) هما:', opts:['أ = 1 ، ب = −1','أ = −1 ، ب = 1','أ = 1 ، ب = 1','أ = 5 ، ب = −5'], ans:0, exp:'أ(س+4) + ب(س−1) = 5. عند س=1: 5أ = 5 ⇒ أ = 1. عند س=−4: −5ب = 5 ⇒ ب = −1.' },
+
+  // 3. المعادلات والمتباينات (7 أسئلة)
+  { topic:'equations', q:'حل المعادلة الخطية: 3س − 7 = 2س + 5 هو:', opts:['س = 12','س = −2','س = 2','س = −12'], ans:0, exp:'ننقل الحدود المتشابهة: 3س − 2س = 5 + 7 ⇒ س = 12.' },
+  { topic:'equations', q:'جذرا المعادلة التربيعية: س² − 7س + 12 = 0 هما:', opts:['3 ، 4','−3 ، −4','2 ، 6','−3 ، 4'], ans:0, exp:'بالتحليل (س − 3)(س − 4) = 0، ومنه س = 3 أو س = 4.' },
+  { topic:'equations', q:'حل المتباينة: 2س − 3 &gt; 5 هو:', opts:['س &gt; 4','س &gt; 1','س &lt; 4','س ≥ 4'], ans:0, exp:'نضيف 3 للطرفين: 2س &gt; 8، ثم نقسم على 2: س &gt; 4.' },
+  { topic:'equations', q:'حل المتباينة: −3س ≤ 12 هو:', opts:['س ≥ −4','س ≤ −4','س ≥ 4','س ≤ 4'], ans:0, exp:'عند القسمة على عدد سالب (−3) نعكس اتجاه المتباينة فتصبح س ≥ −4.' },
+  { topic:'equations', q:'مجال الدالة الكسرية د(س) = <span class="frac"><span class="num">س + 1</span><span class="den">س² − 4</span></span> هو:', opts:['ح − {2 ، −2}','ح − {2}','ح − {4}','ح'], ans:0, exp:'نستبعد أصفار المقام: س² − 4 = 0 ⇒ س = ±2، إذن المجال ح − {2 ، −2}.' },
+  { topic:'equations', q:'مجال الدالة الجذرية د(س) = √(س − 3) هو:', opts:['[3 ، ∞)','(3 ، ∞)','(−∞ ، 3]','ح − {3}'], ans:0, exp:'يجب أن يكون ما تحت الجذر الزوجي ≥ 0، أي س − 3 ≥ 0 ⇒ س ≥ 3.' },
+  { topic:'equations', q:'حل المتباينة التربيعية: س² − 9 ≤ 0 هو:', opts:['[−3 ، 3]','(−3 ، 3)','س ≥ 3','(−∞ ، −3] ∪ [3 ، ∞)'], ans:0, exp:'أصفار (س−3)(س+3) هما −3 و 3، والمقدار سالب أو صفر بين الجذرين: [−3 ، 3].' },
+
+  // 4. حساب المثلثات وأهم صيغه (7 أسئلة)
+  { topic:'trig', q:'حسب متطابقة فيثاغورس الأساسية، فإن (جا²هـ + جتا²هـ) يساوي:', opts:['1','0','2','ظا²هـ'], ans:0, exp:'المتطابقة الأساسية: جا²هـ + جتا²هـ = 1 لأي زاوية هـ.' },
+  { topic:'trig', q:'قيمة المقدار (جا 30° + جتا 60°) تساوي:', opts:['1','<span class="frac"><span class="num">1</span><span class="den">2</span></span>','√3','0'], ans:0, exp:'جا 30° = 0.5 و جتا 60° = 0.5، والمجموع = 1.' },
+  { topic:'trig', q:'الصيغة التي تساوي (قا²هـ) هي:', opts:['1 + ظا²هـ','1 + ظتا²هـ','1 − جا²هـ','1 − ظا²هـ'], ans:0, exp:'بقسمة جا²هـ + جتا²هـ = 1 على جتا²هـ نحصل على: ظا²هـ + 1 = قا²هـ.' },
+  { topic:'trig', q:'حسب قانون ضعف الزاوية، فإن (جا 2هـ) يساوي:', opts:['2 جا هـ جتا هـ','جتا²هـ − جا²هـ','جا²هـ + جتا²هـ','2 جا هـ'], ans:0, exp:'قانون ضعف زاوية الجيب: جا 2هـ = 2 جا هـ جتا هـ.' },
+  { topic:'trig', q:'أيٌّ من الصيغ الآتية يساوي (جتا 2هـ)؟', opts:['جتا²هـ − جا²هـ','2 جا هـ جتا هـ','جا²هـ − جتا²هـ','1 + 2 جا²هـ'], ans:0, exp:'جتا 2هـ = جتا²هـ − جا²هـ = 2جتا²هـ − 1 = 1 − 2جا²هـ.' },
+  { topic:'trig', q:'الزاوية <span class="frac"><span class="num">π</span><span class="den">3</span></span> راديان تساوي بالدرجات:', opts:['60°','30°','45°','90°'], ans:0, exp:'نعوض π = 180°، إذن 180° ÷ 3 = 60°.' },
+  { topic:'trig', q:'النسبة المثلثية <span class="frac"><span class="num">جا هـ</span><span class="den">جتا هـ</span></span> تساوي:', opts:['ظا هـ','ظتا هـ','قا هـ','قتا هـ'], ans:0, exp:'بتعريف الظل: ظا هـ = جا هـ ÷ جتا هـ.' }
+];
+
+const OPT_LETTERS = ['أ', 'ب', 'ج', 'د'];
+const TRIG_CHEATSHEET_HTML = `
+  <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+    <div>
+      <span class="inline-block text-xs font-bold bg-accent/25 text-primary px-3 py-1 rounded-full mb-1.5">مرجع سريع للحفظ</span>
+      <h4 class="font-extrabold text-primary text-lg sm:text-xl">ملخص أهم العلاقات بين الدوال المثلثية</h4>
+    </div>
+    <p class="text-xs text-slate-500">أساسية لتفاضل وتكامل الدوال المثلثية</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+    <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4">
+      <h5 class="font-extrabold text-primary mb-2">١. متطابقات فيثاغورس</h5>
+      <ul class="space-y-1.5 math-expr text-slate-700">
+        <li>• جا²هـ + جتا²هـ = 1</li>
+        <li>• 1 + ظا²هـ = قا²هـ</li>
+        <li>• 1 + ظتا²هـ = قتا²هـ</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4">
+      <h5 class="font-extrabold text-primary mb-2">٢. النسب والمقلوبات</h5>
+      <ul class="space-y-1.5 math-expr text-slate-700">
+        <li>• ظا هـ = جا هـ ÷ جتا هـ</li>
+        <li>• ظتا هـ = جتا هـ ÷ جا هـ</li>
+        <li>• قا هـ = 1 ÷ جتا هـ &nbsp;|&nbsp; قتا هـ = 1 ÷ جا هـ</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4">
+      <h5 class="font-extrabold text-primary mb-2">٣. قوانين ضعف الزاوية</h5>
+      <ul class="space-y-1.5 math-expr text-slate-700">
+        <li>• جا 2هـ = 2 جا هـ جتا هـ</li>
+        <li>• جتا 2هـ = جتا²هـ − جا²هـ</li>
+        <li>• جتا 2هـ = 2جتا²هـ − 1 = 1 − 2جا²هـ</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4">
+      <h5 class="font-extrabold text-primary mb-2">٤. قوانين المجموع والفرق</h5>
+      <ul class="space-y-1.5 math-expr text-slate-700 text-xs sm:text-sm">
+        <li>• جا(أ ± ب) = جا أ جتا ب ± جتا أ جا ب</li>
+        <li>• جتا(أ ± ب) = جتا أ جتا ب ∓ جا أ جا ب</li>
+        <li>• ظا 2هـ = 2ظا هـ ÷ (1 − ظا²هـ)</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4">
+      <h5 class="font-extrabold text-primary mb-2">٥. الإشارات في الأرباع</h5>
+      <ul class="space-y-1.5 text-slate-700 text-xs sm:text-sm">
+        <li>• الأول (0°–90°): <b class="text-primary">الكل موجب</b></li>
+        <li>• الثاني (90°–180°): <b class="text-primary">جا و قتا</b></li>
+        <li>• الثالث (180°–270°): <b class="text-primary">ظا و ظتا</b></li>
+        <li>• الرابع (270°–360°): <b class="text-primary">جتا و قا</b></li>
+      </ul>
+    </div>
+    <div class="rounded-2xl bg-sky-50 border border-sky-100 p-4">
+      <h5 class="font-extrabold text-primary mb-2">٦. الزوايا الخاصة</h5>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-center border-collapse math-expr">
+          <thead>
+            <tr class="bg-primary text-white">
+              <th class="py-1 px-1 rounded-tr-lg">الزاوية</th>
+              <th class="py-1 px-1">0°</th>
+              <th class="py-1 px-1">30°</th>
+              <th class="py-1 px-1">45°</th>
+              <th class="py-1 px-1">60°</th>
+              <th class="py-1 px-1 rounded-tl-lg">90°</th>
+            </tr>
+          </thead>
+          <tbody class="bg-white text-slate-700">
+            <tr class="border-b border-slate-100"><td class="py-1 font-bold text-primary">راديان</td><td>0</td><td>π/6</td><td>π/4</td><td>π/3</td><td>π/2</td></tr>
+            <tr class="border-b border-slate-100"><td class="py-1 font-bold text-primary">جا</td><td>0</td><td>½</td><td>√2/2</td><td>√3/2</td><td>1</td></tr>
+            <tr class="border-b border-slate-100"><td class="py-1 font-bold text-primary">جتا</td><td>1</td><td>√3/2</td><td>√2/2</td><td>½</td><td>0</td></tr>
+            <tr><td class="py-1 font-bold text-primary">ظا</td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>غير معرّف</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+`;
+
+let questions = [];
+let answers = [];
+let curIdx = 0;
+let activeFilter = 'wrong';
+
+const quizIntro = document.getElementById('quizIntro');
+const quizActive = document.getElementById('quizActive');
+const quizResult = document.getElementById('quizResult');
+const trigRefIntroBox = document.getElementById('trigRefIntroBox');
+const trigRefResultBox = document.getElementById('trigRefResultBox');
+
+trigRefIntroBox.innerHTML = `<div class="rounded-2xl border border-slate-200 bg-white p-5">${TRIG_CHEATSHEET_HTML}</div>`;
+trigRefResultBox.innerHTML = TRIG_CHEATSHEET_HTML;
+
+document.getElementById('toggleTrigRefIntroBtn').addEventListener('click', () => {
+  trigRefIntroBox.classList.toggle('hidden');
+});
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function getTopic(id) {
+  return TOPICS.find(t => t.id === id);
+}
+
+function startQuiz() {
+  questions = RAW_QUESTIONS.map((item, i) => ({
+    num: i + 1,
+    topic: item.topic,
+    q: item.q,
+    exp: item.exp,
+    opts: shuffle(item.opts.map((text, idx) => ({ text, correct: idx === item.ans })))
+  }));
+  answers = new Array(questions.length).fill(null);
+  curIdx = 0;
+  quizIntro.classList.add('hidden');
+  quizResult.classList.add('hidden');
+  quizActive.classList.remove('hidden');
+  document.getElementById('quizWarn').classList.add('hidden');
+  document.getElementById('quizQuestionNav').classList.add('hidden');
+  renderQuestion();
+  quizActive.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function renderNavDots() {
+  const wrap = document.getElementById('quizNavDots');
+  wrap.innerHTML = '';
+  questions.forEach((q, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = idx + 1;
+    const isCur = idx === curIdx;
+    const isAns = answers[idx] !== null;
+    btn.className = 'q-dot w-8 h-8 rounded-lg text-xs font-bold border ' + (
+      isCur ? 'bg-primary text-white border-primary ring-2 ring-accent' :
+      isAns ? 'bg-secondary/15 text-primary border-secondary/40' :
+      'bg-white text-slate-500 border-slate-300 hover:border-secondary'
+    );
+    btn.addEventListener('click', () => {
+      curIdx = idx;
+      renderQuestion();
+    });
+    wrap.appendChild(btn);
+  });
+}
+
+function renderQuestion() {
+  const item = questions[curIdx];
+  const topic = getTopic(item.topic);
+  const answeredTotal = answers.filter(a => a !== null).length;
+
+  document.getElementById('quizTopicBadge').textContent = topic.short;
+  document.getElementById('quizProgressText').textContent = `سؤال ${curIdx + 1} من ${questions.length}`;
+  document.getElementById('quizAnsweredCount').textContent = `تمت إجابة ${answeredTotal}`;
+  document.getElementById('quizProgressBar').style.width = `${((curIdx + 1) / questions.length) * 100}%`;
+  document.getElementById('quizQuestionHint').textContent = `المحور: ${topic.title}`;
+  document.getElementById('quizQuestionText').innerHTML = `<span class="text-secondary ml-2">${curIdx + 1}.</span>${item.q}`;
+
+  const optsWrap = document.getElementById('quizOptions');
+  optsWrap.innerHTML = '';
+  item.opts.forEach((opt, optIdx) => {
+    const selected = answers[curIdx] === optIdx;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'quiz-opt flex items-center gap-3 text-right rounded-2xl border-2 p-4 w-full font-bold text-base ' + (
+      selected
+        ? 'border-primary bg-sky-50 text-primary shadow-sm'
+        : 'border-slate-200 bg-white text-slate-700 hover:border-secondary/60 hover:bg-slate-50'
+    );
+    btn.innerHTML = `<span class="shrink-0 w-9 h-9 rounded-xl grid place-items-center text-sm font-black ${selected ? 'bg-primary text-accent' : 'bg-slate-100 text-slate-600'}">${OPT_LETTERS[optIdx]}</span><span class="math-expr leading-relaxed">${opt.text}</span>`;
+    btn.addEventListener('click', () => {
+      answers[curIdx] = optIdx;
+      document.getElementById('quizWarn').classList.add('hidden');
+      renderQuestion();
+    });
+    optsWrap.appendChild(btn);
+  });
+
+  document.getElementById('prevQBtn').disabled = curIdx === 0;
+  const isLast = curIdx === questions.length - 1;
+  document.getElementById('nextQBtn').classList.toggle('hidden', isLast);
+  document.getElementById('submitQuizBtn').classList.toggle('hidden', !isLast);
+  renderNavDots();
+}
+
+function showResults() {
+  const total = questions.length;
+  let score = 0;
+  const stats = {};
+  TOPICS.forEach(t => { stats[t.id] = { correct: 0, total: 0 }; });
+
+  questions.forEach((q, i) => {
+    stats[q.topic].total += 1;
+    const picked = answers[i];
+    if (picked !== null && q.opts[picked] && q.opts[picked].correct) {
+      score += 1;
+      stats[q.topic].correct += 1;
+    }
+  });
+
+  const pct = Math.round((score / total) * 100);
+  document.getElementById('resultScoreBig').textContent = `${score}/${total}`;
+  document.getElementById('resultPercent').textContent = `${pct}%`;
+
+  const weakTopics = [];
+  const midTopics = [];
+  const breakdown = document.getElementById('topicBreakdown');
+  breakdown.innerHTML = '';
+
+  TOPICS.forEach(t => {
+    const s = stats[t.id];
+    const tp = Math.round((s.correct / s.total) * 100);
+    let badgeText, badgeCls, barCls;
+    if (tp >= 80) {
+      badgeText = 'مستوى ممتاز';
+      badgeCls = 'bg-emerald-100 text-emerald-800';
+      barCls = 'bg-emerald-500';
+    } else if (tp >= 50) {
+      badgeText = 'يحتاج مراجعة بسيطة';
+      badgeCls = 'bg-amber-100 text-amber-800';
+      barCls = 'bg-amber-500';
+      midTopics.push(`${t.short} (${s.correct}/${s.total})`);
+    } else {
+      badgeText = 'نقطة ضعف — يحتاج خطة علاجية';
+      badgeCls = 'bg-rose-100 text-rose-800';
+      barCls = 'bg-rose-500';
+      weakTopics.push(`${t.short} (${s.correct}/${s.total})`);
+    }
+    const card = document.createElement('div');
+    card.className = 'rounded-2xl border border-slate-200 bg-slate-50/70 p-4 flex flex-col justify-between';
+    card.innerHTML = `
+      <div>
+        <div class="flex items-start justify-between gap-2 mb-2">
+          <h5 class="font-extrabold text-primary text-sm sm:text-base">${t.title}</h5>
+          <span class="shrink-0 text-xs font-bold px-2.5 py-1 rounded-full ${badgeCls}">${badgeText}</span>
+        </div>
+        <div class="flex items-center justify-between text-xs font-bold text-slate-600 mb-1.5">
+          <span>الدرجة: ${s.correct} من ${s.total}</span>
+          <span>${tp}%</span>
+        </div>
+        <div class="h-2.5 rounded-full bg-slate-200 overflow-hidden mb-3">
+          <div class="h-full ${barCls} rounded-full" style="width:${tp}%"></div>
+        </div>
+      </div>
+      <p class="text-xs text-slate-600 leading-6">${tp >= 80 ? 'أداء قوي في هذا الأساس! يمكنك الانتقال بثقة لمقرر الصف الثالث.' : t.remedy}</p>
+    `;
+    breakdown.appendChild(card);
+  });
+
+  const name = document.getElementById('quizStudentName').value.trim();
+  const greet = name ? `يا ${name}، ` : '';
+  if (weakTopics.length === 0 && midTopics.length === 0) {
+    document.getElementById('resultHeadline').textContent = 'ممتاز! أساسياتك قوية جداً';
+    document.getElementById('resultSubtext').textContent = `${greet}أجبت على ${score} من ${total} بشكل صحيح. يمكنك الانطلاق في دروس الكتاب الأول بثقة، والرجوع لملخص العلاقات المثلثية عند الحاجة.`;
+  } else if (weakTopics.length > 0) {
+    document.getElementById('resultHeadline').textContent = 'لديك نقاط ضعف محددة يسهل علاجها';
+    document.getElementById('resultSubtext').textContent = `${greet}أظهرت النتيجة أنك بحاجة لخطة علاجية مركّزة في: ${weakTopics.join('، ')}. راجع الأخطاء وملخص العلاقات المثلثية أدناه، أو أرسل نتيجتك عبر واتساب لنساعدك في خطة سريعة.`;
+  } else {
+    document.getElementById('resultHeadline').textContent = 'أداء جيد مع حاجة لمراجعة خفيفة';
+    document.getElementById('resultSubtext').textContent = `${greet}تحتاج فقط لمراجعة سريعة في: ${midTopics.join('، ')}. اطّلع على شرح الأخطاء بالأسفل لتثبيت الفهم تماماً.`;
+  }
+
+  // رابط إرسال التشخيص عبر واتساب
+  let waMsg = `السلام عليكم أكاديمية الحل،\n`;
+  if (name) waMsg += `الاسم: ${name}\n`;
+  waMsg += `أتممت الاختبار التشخيصي للرياضيات (30 سؤالاً)\n`;
+  waMsg += `النتيجة الكلية: ${score}/${total} (${pct}%)\n`;
+  TOPICS.forEach(t => {
+    const s = stats[t.id];
+    waMsg += `- ${t.short}: ${s.correct}/${s.total}\n`;
+  });
+  waMsg += weakTopics.length ? `المحاور التي تحتاج خطة علاجية: ${weakTopics.join('، ')}` : `أرغب في الاستفسار عن المتابعة والإعداد.`;
+  document.getElementById('sendReportWaBtn').href = 'https://wa.me/249116510772?text=' + encodeURIComponent(waMsg);
+
+  activeFilter = (score === total) ? 'all' : 'wrong';
+  renderReviewFilters();
+  renderReviewList();
+
+  quizActive.classList.add('hidden');
+  quizResult.classList.remove('hidden');
+  quizResult.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function renderReviewFilters() {
+  const wrap = document.getElementById('reviewFilters');
+  const wrongCount = questions.filter((q, i) => {
+    const p = answers[i];
+    return p === null || !q.opts[p].correct;
+  }).length;
+  const tabs = [
+    { id: 'wrong', label: `الأخطاء (${wrongCount})` },
+    { id: 'all', label: `الكل (30)` },
+    ...TOPICS.map(t => ({ id: t.id, label: t.short }))
+  ];
+  wrap.innerHTML = '';
+  tabs.forEach(tab => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = tab.label;
+    b.className = 'px-3 py-1.5 rounded-full text-xs font-bold border transition ' + (
+      activeFilter === tab.id
+        ? 'bg-primary text-white border-primary'
+        : 'bg-white text-slate-600 border-slate-300 hover:border-secondary'
+    );
+    b.addEventListener('click', () => {
+      activeFilter = tab.id;
+      renderReviewFilters();
+      renderReviewList();
+    });
+    wrap.appendChild(b);
+  });
+}
+
+function renderReviewList() {
+  const wrap = document.getElementById('reviewList');
+  wrap.innerHTML = '';
+  const items = questions.map((q, i) => ({ q, i, picked: answers[i] })).filter(({ q, picked }) => {
+    const ok = picked !== null && q.opts[picked].correct;
+    if (activeFilter === 'wrong') return !ok;
+    if (activeFilter === 'all') return true;
+    return q.topic === activeFilter;
+  });
+
+  if (items.length === 0) {
+    wrap.innerHTML = '<p class="text-center text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-2xl py-6 font-bold">رائع! لا توجد أخطاء في هذا التصنيف.</p>';
+    return;
+  }
+
+  items.forEach(({ q, i, picked }) => {
+    const correctOpt = q.opts.find(o => o.correct);
+    const ok = picked !== null && q.opts[picked].correct;
+    const div = document.createElement('div');
+    div.className = 'rounded-2xl border p-4 ' + (ok ? 'border-emerald-200 bg-emerald-50/40' : 'border-rose-200 bg-rose-50/40');
+    div.innerHTML = `
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+        <span class="text-xs font-bold text-slate-500">سؤال ${i + 1} • ${getTopic(q.topic).short}</span>
+        <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${ok ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">${ok ? 'صحيحة' : (picked === null ? 'لم تتم الإجابة' : 'غير صحيحة')}</span>
+      </div>
+      <p class="font-bold text-primary text-sm sm:text-base math-expr mb-2">${q.q}</p>
+      <div class="text-xs sm:text-sm space-y-1 text-slate-700">
+        ${picked !== null ? `<p>إجابتك: <span class="math-expr font-bold ${ok ? 'text-emerald-700' : 'text-rose-700'}">${q.opts[picked].text}</span></p>` : ''}
+        ${!ok ? `<p>الإجابة الصحيحة: <span class="math-expr font-bold text-emerald-700">${correctOpt.text}</span></p>` : ''}
+        <p class="text-slate-600 pt-1 leading-6"><b>الشرح:</b> ${q.exp}</p>
+      </div>
+    `;
+    wrap.appendChild(div);
+  });
+}
+
+document.getElementById('startQuizBtn').addEventListener('click', startQuiz);
+document.getElementById('retakeQuizBtn').addEventListener('click', startQuiz);
+document.getElementById('toggleNavBtn').addEventListener('click', () => {
+  document.getElementById('quizQuestionNav').classList.toggle('hidden');
+});
+document.getElementById('prevQBtn').addEventListener('click', () => {
+  if (curIdx > 0) { curIdx--; renderQuestion(); }
+});
+document.getElementById('nextQBtn').addEventListener('click', () => {
+  if (curIdx < questions.length - 1) { curIdx++; renderQuestion(); }
+});
+document.getElementById('submitQuizBtn').addEventListener('click', () => {
+  const unanswered = answers.filter(a => a === null).length;
+  if (unanswered > 0) {
+    const warn = document.getElementById('quizWarn');
+    warn.textContent = `تنبيه: لديك ${unanswered} سؤال لم تُجب عليه بعد. يمكنك الانتقال لها من خريطة الأسئلة بالأعلى، أو الضغط على "إنهاء وعرض النتيجة" لإصدار التقرير الآن.`;
+    warn.classList.remove('hidden');
+    return;
+  }
+  showResults();
+});
+document.getElementById('finishEarlyBtn').addEventListener('click', showResults);
+
+</script>
+</body>
+</html>
